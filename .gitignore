@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+
+# PyInstaller (ejecutable compilado)
+*.spec
+*.exe
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temporales
+*.log
+*.tmp
+
+# Archivos generados (se recrean con: python generar_docs.py)
+documentacion.pdf
+
+# Claude Code (configuracion local del editor)
+.claude/
